@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VibeWriter AI — Social Media Caption Generator</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+    <h1 class="logo">VibeWriter <span>AI</span></h1>
+    <nav>
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#generator" class="btn">Generate</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Create Viral Social Media Captions in 2 Seconds</h2>
+    <p>AI-powered captions for Instagram, TikTok, Facebook & more.</p>
+    <a href="#generator" class="cta-btn">Generate My Caption</a>
+</section>
+
+<section id="features" class="features">
+    <h2>Features</h2>
+    <div class="grid">
+        <div class="card">✨ AI Caption Generator</div>
+        <div class="card">🎤 Tone Selector</div>
+        <div class="card">📸 Photo-to-Caption</div>
+        <div class="card">📊 Hashtag Generator</div>
+        <div class="card">🔁 Reels Script Generation</div>
+        <div class="card">🌍 Multi-Language Support</div>
+    </div>
+</section>
+
+<section id="generator" class="generator">
+    <h2>Generate a Caption</h2>
+    <textarea id="prompt" placeholder="Describe your post..."></textarea>
+
+    <select id="tone">
+        <option value="aesthetic">Aesthetic</option>
+        <option value="funny">Funny</option>
+        <option value="bold">Bold</option>
+        <option value="romantic">Romantic</option>
+    </select>
+
+    <button id="generate">Generate</button>
+
+    <div id="output"></div>
+</section>
+
+<section id="pricing" class="pricing">
+    <h2>Pricing</h2>
+
+    <div class="price-grid">
+        <div class="price-card">
+            <h3>Free</h3>
+            <p>10 captions per day</p>
+            <p>Basic tones</p>
+            <p>Ads included</p>
+            <button>Try Free</button>
+        </div>
+
+        <div class="price-card pro">
+            <h3>Pro — $9/mo</h3>
+            <p>Unlimited captions</p>
+            <p>No ads</p>
+            <p>Photo-to-Caption</p>
+            <p>Hashtag Generator</p>
+            <button>Upgrade</button>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 VibeWriter AI</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
